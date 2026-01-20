@@ -1,0 +1,123 @@
+/* --- RESET & BASE --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f8fafc; /* Slate 50 */
+    color: #1e293b;
+    font-family: 'Inter', -apple-system, sans-serif;
+    line-height: 1.5;
+}
+
+/* --- LOGIN PAGE --- */
+/* Targetting the login container */
+.min-h-screen {
+    background: radial-gradient(circle at top right, #1e3a8a, #0f172a) !important;
+}
+
+form.bg-white {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+/* --- HEADER SECTION --- */
+.bg-white.p-6.rounded-\[2rem\] {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(8px);
+    border: 1px solid #e2e8f0;
+    position: sticky;
+    top: 20px;
+    z-index: 40;
+}
+
+/* --- CARDS & TABLES --- */
+/* Baris tabel agar terlihat seperti kartu terpisah */
+tbody tr {
+    transition: all 0.3s ease;
+}
+
+tbody tr:hover {
+    background-color: #f1f5f9 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* Gaya khusus untuk kolom Bahan di Gudang & Finance */
+.p-4.rounded-3xl.border {
+    transition: all 0.2s ease;
+    border-color: #f1f5f9;
+}
+
+.p-4.rounded-3xl.border:hover {
+    border-color: #3b82f6;
+    transform: scale(1.02);
+}
+
+/* --- INPUTS & BUTTONS --- */
+input, select {
+    transition: all 0.2s ease;
+    border: 1.5px solid #e2e8f0 !important;
+}
+
+input:focus, select:focus {
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+button {
+    cursor: pointer;
+    letter-spacing: 0.025em;
+}
+
+/* --- MODAL STYLE --- */
+.fixed.inset-0 {
+    animation: fadeIn 0.3s ease-out;
+}
+
+form.max-w-2xl {
+    animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 0 0 1px rgba(0,0,0,0.05), 0 20px 50px rgba(0,0,0,0.2);
+}
+
+/* --- ANIMATIONS --- */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Status Lunas & Jatuh Tempo */
+.bg-green-100 {
+    background-color: #dcfce7 !important;
+    color: #15803d !important;
+    border: 1px solid #bbf7d0;
+}
+
+.bg-red-100 {
+    background-color: #fee2e2 !important;
+    color: #b91c1c !important;
+    border: 1px solid #fecaca;
+}
+
+/* Scrollbar halus */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
